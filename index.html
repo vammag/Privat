@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Відновлення сесії</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+        body {
+            background-color: #f5f5f5;
+            min-height: 100vh;
+        }
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 22px 20px;
+            background: #ffffff;
+            border-bottom: 1px solid #eee;
+        }
+        .close {
+            font-size: 28px;
+            color: #555;
+        }
+        .header-title {
+            font-size: 22px;
+            color: #222;
+        }
+        .user-icon {
+            font-size: 24px;
+            color: #666;
+        }
+        .content {
+            padding: 40px 24px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+        }
+        .logo-img {
+            width: 160px;
+            height: 160px;
+            object-fit: contain;
+        }
+        .desc-text {
+            font-size: 28px;
+            color: #222;
+        }
+        .input-wrap {
+            width: 100%;
+            position: relative;
+        }
+        .label-pass {
+            color: #22b14c;
+            font-size: 22px;
+            display: block;
+            margin-bottom: 6px;
+        }
+        #pass {
+            width: 100%;
+            border: none;
+            border-bottom: 3px solid #22b14c;
+            background: transparent;
+            font-size: 24px;
+            padding: 8px 0;
+            outline: none;
+        }
+        .eye {
+            position: absolute;
+            right: 4px;
+            bottom: 10px;
+            font-size: 26px;
+            color: #777;
+        }
+        .forgot {
+            width: 100%;
+            text-align: left;
+            color: #22b14c;
+            font-size: 30px;
+            font-weight: 500;
+        }
+        .spacer {
+            flex-grow: 1;
+        }
+        .bottom-btn-wrap {
+            width: 100%;
+            padding: 20px 24px 36px;
+        }
+        #btnContinue {
+            width: 100%;
+            padding: 18px;
+            border: none;
+            border-radius: 16px;
+            background-color: #22b14c;
+            color: white;
+            font-size: 24px;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="close">×</div>
+        <div class="header-title">Відновлення сесії</div>
+        <div class="user-icon">👥</div>
+    </div>
+
+    <div class="content">
+        <img src="logo.png" alt="logo" class="logo-img">
+        <div class="desc-text">Введіть пароль Приват24</div>
+
+        <div class="input-wrap">
+            <span class="label-pass">Пароль Приват24</span>
+            <input id="pass" type="password">
+            <span class="eye" id="toggleEye">👁</span>
+        </div>
+
+        <div class="forgot">Забули пароль?</div>
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="bottom-btn-wrap">
+        <button id="btnContinue">Продовжити</button>
+    </div>
+
+    <script>
+        const input = document.getElementById('pass');
+        const eye = document.getElementById('toggleEye');
+        const btn = document.getElementById('btnContinue');
+
+        eye.onclick = () => {
+            if (input.type === "password") input.type = "text";
+            else input.type = "password";
+        };
+
+        btn.onclick = () => {
+            console.log("Пароль:", input.value);
+        };
+    </script>
+</body>
+</html>
