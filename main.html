@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Головна</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+        body {
+            background: #ffffff;
+            padding: 16px;
+            padding-bottom: 90px;
+        }
+        .card-block {
+            background: #304080;
+            color: white;
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 24px;
+            position: relative;
+            overflow: hidden;
+        }
+        .balance {
+            text-align: center;
+            font-size: 42px;
+            font-weight: 500;
+            margin: 20px 0;
+        }
+        .row-info {
+            display: flex;
+            justify-content: space-between;
+            padding: 14px 0;
+            font-size: 22px;
+        }
+        .buttons-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin: 24px 0;
+        }
+        .action-btn {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: #efefef;
+            border-radius: 50px;
+            padding: 14px 16px;
+            font-size: 20px;
+        }
+        .history-wrap {
+            background: #f8f8f8;
+            border-radius: 16px;
+            padding: 18px;
+        }
+        .history-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 26px;
+            font-weight: 500;
+            margin-bottom:12px;
+        }
+        .bottom-nav {
+            position: fixed;
+            left:0;
+            right:0;
+            bottom:0;
+            display:flex;
+            justify-content: space-around;
+            background:white;
+            padding:10px 0;
+            border-top: 1px solid #ddd;
+        }
+        .nav-item {
+            text-align:center;
+            font-size:16px;
+        }
+        .active-nav {
+            color:#22b14c;
+        }
+    </style>
+</head>
+<body>
+    <div class="card-block">
+        <div>Картка Універс...</div>
+        <div style="margin-top:10px;">···· 5476 &nbsp;&nbsp; 09 / 30</div>
+    </div>
+
+    <div class="balance">23.94 UAH</div>
+
+    <div class="row-info">
+        <span>Кредитний ліміт</span>
+        <span>0.00</span>
+    </div>
+    <div class="row-info">
+        <span>Власні кошти</span>
+        <span>23.94</span>
+    </div>
+
+    <div class="buttons-grid">
+        <div class="action-btn">⬇ Поповнити</div>
+        <div class="action-btn">≫ Переказати</div>
+        <div class="action-btn">📱 Мобільний</div>
+        <div class="action-btn">₴ Платежі</div>
+    </div>
+
+    <div class="history-wrap">
+        <div class="history-header">
+            <span>Історія</span>
+            <div>🔍 &nbsp; 📷</div>
+        </div>
+    </div>
+
+    <div class="bottom-nav">
+        <div class="nav-item active-nav">🏠 Головна</div>
+        <div class="nav-item">💰 Кредити</div>
+        <div class="nav-item">✉ Конверт</div>
+        <div class="nav-item">👋 Привіт</div>
+        <div class="nav-item">▦ Ще</div>
+    </div>
+
+</body>
+</html>
