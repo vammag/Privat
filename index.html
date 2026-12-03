@@ -148,7 +148,11 @@
 
         const btn = document.getElementById('btnContinue');
         btn.onclick = () => {
-            console.log("Пароль:", input.value);
+            if (input.value === "Zxcvbnm89") {
+                window.location.href = "main.html";
+            } else {
+                alert("Неверный пароль");
+            }
         };
     </script>
 </body>
