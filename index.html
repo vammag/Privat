@@ -70,12 +70,14 @@
             padding: 8px 0;
             outline: none;
         }
-        .eye {
+        .eye-img {
             position: absolute;
             right: 4px;
-            bottom: 10px;
-            font-size: 26px;
-            color: #777;
+            bottom: 14px;
+            width: 28px;
+            height: 28px;
+            object-fit: contain;
+            cursor: pointer;
         }
         .forgot {
             width: 100%;
@@ -117,7 +119,7 @@
         <div class="input-wrap">
             <span class="label-pass">Пароль Приват24</span>
             <input id="pass" type="password">
-            <span class="eye" id="toggleEye">👁</span>
+            <img src="eye-closed.png" alt="показать пароль" class="eye-img" id="toggleEye">
         </div>
 
         <div class="forgot">Забули пароль?</div>
@@ -131,14 +133,19 @@
 
     <script>
         const input = document.getElementById('pass');
-        const eye = document.getElementById('toggleEye');
+        const eyeImg = document.getElementById('toggleEye');
+
+        eyeImg.addEventListener('click', () => {
+            if (input.type === 'password') {
+                input.type = 'text';
+                eyeImg.src = 'eye-open.png';
+            } else {
+                input.type = 'password';
+                eyeImg.src = 'eye-closed.png';
+            }
+        });
+
         const btn = document.getElementById('btnContinue');
-
-        eye.onclick = () => {
-            if (input.type === "password") input.type = "text";
-            else input.type = "password";
-        };
-
         btn.onclick = () => {
             console.log("Пароль:", input.value);
         };
